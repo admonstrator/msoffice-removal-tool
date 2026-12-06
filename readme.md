@@ -206,6 +206,6 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 
 <div align="center">
 
-_Last updated: 2026-11-29_
+_Last updated: 2026-12-06_
 
 </div>
